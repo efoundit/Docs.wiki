@@ -1,0 +1,1 @@
+Our API consists of micro service architecture hosted on the Amazon Web Services Platform. (See Technical Stack for details) 
