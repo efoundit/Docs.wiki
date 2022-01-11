@@ -1,0 +1,1 @@
+The app is a progressive web application bringing innovative shopping solutions to a worldwide audience. 
